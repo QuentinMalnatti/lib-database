@@ -1,0 +1,4 @@
+git+https://github.com/QuentinMalnatti/lib-logger.git@v1.1.1#egg=personallogger
+
+supabase==2.27.0
+pandas==2.2.3
