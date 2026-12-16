@@ -1,7 +1,7 @@
 from datetime import datetime
 import pandas as pd
 
-from personnal_database_manager.database_managers.supabase_manager import SupabaseManager
+from personal_database_manager.database_managers.supabase_manager import SupabaseManager
 
 
 def test_supabase_manager():

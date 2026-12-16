@@ -4,7 +4,7 @@ from typing import Any
 import pandas as pd
 from supabase import create_client
 
-from personnal_database_manager.logger import LoggerDecoratorDbManager, LoggerBaseDbManager
+from personal_database_manager.logger import LoggerDecoratorDbManager, LoggerBaseDbManager
 
 from .abstract_db_manager import AbstractDbManager
 
